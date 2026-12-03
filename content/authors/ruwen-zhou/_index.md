@@ -20,7 +20,7 @@ interests:
 organizations:
 - name: Nanyang Technological University
   url: ""
-role: PhD Candidate (Co-supervised with Prof. Sunny Wong)
+role: Former PhD student (co-supervised with Prof. Sunny Wong, 2024-2026)
 social:
 # - icon: house
 #   icon_pack: fas
@@ -44,9 +44,10 @@ status:
 superuser: false
 title: Ruwen ZHOU
 user_groups:
-- Co-supervised Students
+- Co-supervised Students1
+- Alumni
 ---
 
 My research focuses on data analysis of gut microbiome data, with a specialization in biostatistics, mathematical modeling, and bioinformatics. I aim to uncover insights into microbial communities and their interactions with diet and health.
- 
 
+I passed my PhD oral defense on November 30, 2026.

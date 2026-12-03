@@ -274,6 +274,7 @@ sections:
         <div class="month-block">
           <div class="month-title">November 2026</div>
           <div class="gallery">
+            <div class="image-container"><img src="lab/2026-11-30-ruwen-zhou-phd-oral-defense.jpg" alt="Ruwen ZHOU on the day of her PhD oral defense"><div class="caption">2026/11/30 Ruwen ZHOU passed her PhD oral defense</div></div>
             <div class="image-container"><img src="lab/2026-11-26-Jay passed the QE.png" alt="Jiramet (Jay) KINCHAGAWAT celebrates passing his PhD Qualifying Examination"><div class="caption">2026/11/26 Jay passed his PhD Qualifying Examination</div></div>
             <div class="image-container"><img src="lab/2026-11-23-Yi-Chuan first day in the lab as Research fellow.jpeg" alt="Xiaotao Shen and Yi-Chuan WANG outside the lab on her first day"><div class="caption">2026/11/23 Yi-Chuan WANG’s first day as a postdoctoral fellow</div></div>
             <div class="image-container"><img src="lab/2026-11-21-Hyper Interdisciplinary Conference-Yuting Wang oral presentation1.jpeg" alt="2026/11/21 Yuting WANG presenting FeatureMAP at HIC Singapore 2026"><div class="caption">2026/11/21 Yuting WANG presenting FeatureMAP at HIC Singapore 2026</div></div>
