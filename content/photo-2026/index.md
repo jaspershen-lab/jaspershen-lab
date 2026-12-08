@@ -270,7 +270,14 @@ sections:
         </section>
 
 
-        <!-- 10月 -->
+        <div class="month-block">
+          <div class="month-title">December 2026</div>
+          <div class="gallery">
+            <div class="image-container"><img src="lab/2026-12-07-chi-fang-hsu-passes-qe.png" alt="Chi Fang HSU speaking during her qualifying examination on Zoom"><div class="caption">2026/12/07 Chi Fang HSU passes her PhD Qualifying Examination</div></div>
+            <div class="image-container"><img src="lab/2026-12-07-xiaotao-shen-talk-tsinghua-shenzhen.jpg" alt="Xiaotao SHEN with colleagues at the Institute of Biopharmaceutical and Health Engineering in Shenzhen"><div class="caption">2026/12/07 Xiaotao SHEN gives a talk at Tsinghua Shenzhen International Graduate School</div></div>
+          </div>
+        </div>
+
         <div class="month-block">
           <div class="month-title">November 2026</div>
           <div class="gallery">
